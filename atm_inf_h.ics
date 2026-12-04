@@ -84,14 +84,14 @@ URL:https://www.rffm.es/acta-partido/5622369?temporada=22&competicion=2673
  7828&grupo=26737839
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:J8: ATM ❤️🤍 vs Villaverde San Andrés 'A'
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+SUMMARY:J8: ATM ❤️🤍 vs Villaverde San Andrés 'A' (19h15)
+DTSTART:20270120T191500
+DTEND:20270120T210000
 UID:rffm-atm-inf-h-jornada-8@rffm.es
 DESCRIPTION:Jornada 8\nLocal: CLUB ATLETICO DE MADRID S.A.D. 'H'\nVisitant
- e: S.A.D. VILLAVERDE SAN ANDRES 'A'\nCitación: pendiente de confirmar\nAc
- ta: https://www.rffm.es/acta-partido/5744692?temporada=22&competicion=2673
- 7828&grupo=26737839\nHora: pendiente de confirmar en RFFM
+ e: S.A.D. VILLAVERDE SAN ANDRES 'A'\nCitación: 18:15\nActa: https://www.r
+ ffm.es/acta-partido/5744692?temporada=22&competicion=26737828&grupo=267378
+ 39
 URL:https://www.rffm.es/acta-partido/5744692?temporada=22&competicion=2673
  7828&grupo=26737839
 END:VEVENT
